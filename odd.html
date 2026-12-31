@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Product Details</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f1f3f6;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            border: 2px solid #294d83;
+            border-radius: 12px;
+            padding: 8px;
+        }
+
+        header {
+            background: #173e75;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        header p {
+            font-size: 12px;
+            font-weight: normal;
+            margin-top: 8px;
+        }
+
+        nav {
+            background: #244d87;
+            padding: 12px;
+            margin-top: 5px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 25px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        .product-card {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            padding: 25px;
+            margin: 25px 12px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            background: #fff;
+        }
+
+        .laptop {
+            width: 45%;
+            text-align: center;
+        }
+
+        .screen {
+            width: 230px;
+            height: 125px;
+            background: #1760ad;
+            border: 8px solid #252d39;
+            border-radius: 10px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .circle {
+            width: 95px;
+            height: 95px;
+            background: #55a9c9;
+            border-radius: 50%;
+            margin-top: 35px;
+        }
+
+        .base {
+            width: 270px;
+            height: 15px;
+            background: #b7c1ca;
+            margin: auto;
+            clip-path: polygon(5% 0, 95% 0, 100% 100%, 0 100%);
+        }
+
+        .details {
+            width: 55%;
+        }
+
+        .details h2 {
+            color: #303030;
+            margin-bottom: 8px;
+        }
+
+        .details .subtitle {
+            color: #777;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        .details h3 {
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        ul {
+            padding-left: 20px;
+            line-height: 1.8;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .bottom {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+
+        .price {
+            color: #a83232;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .buy {
+            background: #2876c7;
+        }
+
+        .cart {
+            background: #d58b27;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+
+        @media (max-width: 600px) {
+            .product-card {
+                flex-direction: column;
+            }
+
+            .laptop, .details {
+                width: 100%;
+            }
+
+            nav a {
+                margin-right: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            TechStore | Product Details
+            <p>Explore our latest technology and electronic devices</p>
+        </header>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Offers</a>
+            <a href="#">Support</a>
+        </nav>
+
+        <div class="product-card">
+
+            <div class="laptop">
+                <div class="screen">
+                    <div class="circle"></div>
+                </div>
+                <div class="base"></div>
+            </div>
+
+            <div class="details">
+
+                <h2>UltraBook Pro 14</h2>
+
+                <p class="subtitle">
+                    Lightweight performance laptop
+                </p>
+
+                <h3>Specifications</h3>
+
+                <ul>
+                    <li>16 GB RAM | 512 GB SSD</li>
+                    <li>14-inch Full HD display</li>
+                    <li>Long battery life</li>
+                    <li>1-year manufacturer warranty</li>
+                </ul>
+
+                <div class="bottom">
+
+                    <span class="price">₹84,900</span>
+
+                    <button class="buy" onclick="buyNow()">
+                        Buy Now
+                    </button>
+
+                    <button class="cart" onclick="addToCart()">
+                        Add To Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+        function buyNow() {
+            alert("Thank you! Proceeding to Buy Now.");
+        }
+
+        function addToCart() {
+            alert("UltraBook Pro 14 added to cart!");
+        }
+    </script>
+
+</body>
+</html>
